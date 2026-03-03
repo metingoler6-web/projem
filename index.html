@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projem - İndir</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+      padding: 48px 40px;
+      text-align: center;
+      max-width: 480px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #555;
+      font-size: 1rem;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    .download-btn {
+      display: inline-block;
+      background-color: #0066ff;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: bold;
+      padding: 14px 36px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    .download-btn:hover {
+      background-color: #0052cc;
+    }
+
+    .footer {
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Projem</h1>
+    <p>Proje dosyalarını ZIP arşivi olarak indirmek için aşağıdaki butona tıklayın.</p>
+    <a
+      class="download-btn"
+      href="https://github.com/metingoler6-web/projem/archive/refs/heads/main.zip"
+      download
+    >
+      ⬇ Projeyi İndir
+    </a>
+    <div class="footer">
+      <p>Kaynak kodu GitHub üzerinde mevcuttur.</p>
+    </div>
+  </div>
+</body>
+</html>
